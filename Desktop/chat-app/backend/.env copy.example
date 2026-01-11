@@ -1,0 +1,8 @@
+DB_HOST=localhost
+DB_USER=javauser
+DB_PASSWORD= 
+DB_NAME=chat_app
+JWT_SECRET= 66
+NODE_ENV=development
+PORT=5000
+CLIENT_URL=http://localhost:3000

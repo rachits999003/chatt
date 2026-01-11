@@ -1,0 +1,26 @@
+{
+  "name": "chat-app",
+  "version": "1.0.0",
+  "description": "Professional Chat Application with Electron and Socket.io",
+  "main": "electron/main.js",
+  "homepage": "./",
+  "scripts": {
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "electron": "cd frontend && npm run build && electron ../electron/main.js",
+    "electron-dev": "concurrently \"npm run backend\" \"cd frontend && npm start\" \"wait-on http://localhost:3000 && electron ../electron/main.js --dev\"",
+    "build-exe": "cd frontend && npm run build && npm run electron-build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.1",
+    "wait-on": "^7.0.1"
+  },
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  },
+  "author": "",
+  "license": "MIT"
+}
